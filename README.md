@@ -8,7 +8,7 @@
 - ### [Battle Realms Data Editor (XLSX)](https://github.com/anldori/Battle-Realms-Data-Editor-XLSX)
 - ### [Battle Realms - H2O Master Extract (Any Edition)](https://github.com/Aldrin-John-Olaer-Manalansan/H2O_Master)
 - ### [Reverse Engineer AI-Agent](https://github.com/morluto/rea) - if possible on BR
-
+- ### [Battle Realms Recomp](https://github.com/eendor/battle-realms-recomp) -  Battle Realms: Zen Edition for ARM64 Android 
 
 
 ---
